@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "tasks": [{
+    "label": "build",
+    "type": "process",
+    "command": "C:/msys64/mingw64/bin/mingw32-make.exe",
+    "options": { "env": { "PATH": "C:/msys64/mingw64/bin;${env:PATH}" } },
+    "group": { "kind": "build", "isDefault": true },
+    "problemMatcher": "$gcc"
+  }]
+}
